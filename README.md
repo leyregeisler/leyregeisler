@@ -1,6 +1,6 @@
 ## Hi, I'm Leyre 😊
 
-I'm the founder of [Friendgo](https://friendgo.co), a Salt Lake app for finding things to do and people to go with. It's live on the web and on Google Play.
+I'm the co-founder of [Friendgo](https://friendgo.co), a Salt Lake app for finding things to do and people to go with. It's live on the web and on Google Play.
 
 **How I build**
 
